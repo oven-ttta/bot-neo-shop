@@ -1,0 +1,98 @@
+{
+  "embedColor": "#5865F2",
+  "brandName": "NEO SHOP",
+  "brandIcon": "",
+  "ticket": {
+    "categoryId": "1538050167868235836",
+    "logChannelId": "1538050173459243100",
+    "staffRoleIds": [
+      "1538050160343650347"
+    ],
+    "maxOpenPerUser": 1,
+    "closeDelaySeconds": 5,
+    "dmTranscriptToOwner": true,
+    "priorityStaffOnly": true,
+    "defaultPriority": "normal",
+    "priorities": [
+      {
+        "key": "low",
+        "label": "ต่ำ",
+        "emoji": "🟢",
+        "color": "#57F287",
+        "description": "ไม่เร่งด่วน รอได้"
+      },
+      {
+        "key": "normal",
+        "label": "ปกติ",
+        "emoji": "🟡",
+        "color": "#5865F2",
+        "description": "ระดับมาตรฐาน"
+      },
+      {
+        "key": "high",
+        "label": "สูง",
+        "emoji": "🟠",
+        "color": "#E67E22",
+        "description": "ควรจัดการก่อนตั๋วอื่น"
+      },
+      {
+        "key": "urgent",
+        "label": "ด่วนมาก",
+        "emoji": "🔴",
+        "color": "#ED4245",
+        "description": "กระทบการใช้งาน ต้องรีบจัดการ",
+        "ping": true
+      }
+    ],
+    "categories": [
+      {
+        "key": "buy",
+        "slug": "buy",
+        "label": "สั่งซื้อสินค้า",
+        "description": "ต้องการสั่งซื้อ / สอบถามราคาสินค้า",
+        "emoji": "🛒",
+        "style": "Success"
+      },
+      {
+        "key": "support",
+        "slug": "help",
+        "label": "แจ้งปัญหา / เคลม",
+        "description": "สินค้ามีปัญหา ใช้งานไม่ได้ ต้องการเคลม",
+        "emoji": "🛠️",
+        "style": "Danger"
+      },
+      {
+        "key": "question",
+        "slug": "ask",
+        "label": "สอบถามทั่วไป",
+        "description": "สอบถามข้อมูลอื่น ๆ",
+        "emoji": "💬",
+        "style": "Primary"
+      },
+      {
+        "key": "partner",
+        "slug": "biz",
+        "label": "ร่วมงาน / ตัวแทนจำหน่าย",
+        "description": "ติดต่อธุรกิจ สมัครเป็นตัวแทน",
+        "emoji": "🤝",
+        "style": "Secondary"
+      }
+    ]
+  },
+  "verify": {
+    "roleId": "1538050155285315654",
+    "unverifiedRoleId": "1538050157348917299",
+    "autoRoleOnJoin": true,
+    "logChannelId": "1538050175971500123",
+    "captcha": true,
+    "captchaLength": 5,
+    "captchaTimeoutSeconds": 180,
+    "minAccountAgeDays": 3,
+    "rules": [
+      "ห้ามสแปม โฆษณา หรือชวนเข้าเซิร์ฟเวอร์อื่น",
+      "ห้ามใช้คำหยาบคาย ดูหมิ่น หรือคุกคามผู้อื่น",
+      "ห้ามซื้อขายนอกระบบตั๋ว ทางร้านไม่รับผิดชอบทุกกรณี",
+      "เคารพการตัดสินใจของทีมงาน"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "neo-shop-bot",
+  "version": "1.0.0",
+  "description": "Discord bot: ระบบเปิดตั๋ว (Ticket) และระบบยืนยันตัวตน (Verify)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}
